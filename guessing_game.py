@@ -1,23 +1,23 @@
-import random
+    import random
 play = 'yes'
 while play == 'yes':
     secret = random.randint(1, 100)
-    guess = int(input('خمني الرقم من 1 حتى 100: '))
+    guess = int(input('Guess the number from 1 to 100: '))
     tries = 1
     while guess != secret and tries < 10:
         if guess < secret:
-            print('الرقم أكبر من هادا')
+            print('The number is bigger than that')
         else:
-            print('الرقم أصغر من هادا')
-        guess = int(input('عاودي خمني: '))
+            print('The number is smaller than that')
+        guess = int(input('Guess again: '))
         tries = tries + 1
     if guess == secret:
-        print('برافو، لقيتيه في', tries, 'محاولات')
+        print('Well done, you found it in', tries, 'tries')
         if tries <= 3:
-            print('ممتاز، نتي ذكية')
+            print('Excellent, you are smart')
         elif tries <= 10:
-            print('مزيان')
+            print('Good job')
     else:
-        print('خسرتي، الرقم كان', secret)
-    play = input('واش بغيتي تلعبي مرة أخرى؟ yes / no: ')
-print('صافي، بسلامة')
+        print('You lost, the number was', secret)
+    play = input('Do you want to play again? yes / no: ')
+print('Goodbye')
